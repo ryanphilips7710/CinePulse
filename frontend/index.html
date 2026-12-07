@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePulse | Real-Time Netflix Release Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="pulse-dot"></span>
+            <h1>CinePulse <span class="badge">LIVE</span></h1>
+        </div>
+        <div class="controls">
+            <label for="show-select">Tracking Release:</label>
+            <select id="show-select">
+                <option value="101">Stranger Things: Season 5 (ID: 101)</option>
+                <option value="102">Squid Game: Season 3 (ID: 102)</option>
+                <option value="103">Wednesday: Season 2 (ID: 103)</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        <section class="card virality-card">
+            <h2>7-Day Virality Forecast (Model B)</h2>
+            <div class="metric-big" id="virality-views">-- M</div>
+            <p class="subtitle">Projected 7-Day Global Netflix Views</p>
+            <div class="status-pill" id="virality-status">Awaiting Live Stream...</div>
+        </section>
+
+        <section class="card chart-card">
+            <h2>Live Sentiment Ratio (Model A)</h2>
+            <div class="canvas-wrapper">
+                <canvas id="sentimentChart"></canvas>
+            </div>
+        </section>
+
+        <section class="card chart-card">
+            <h2>Audience Emotion Breakdown</h2>
+            <div class="canvas-wrapper">
+                <canvas id="emotionChart"></canvas>
+            </div>
+        </section>
+
+        <section class="card feed-card">
+            <h2>Live Classified Stream Feed</h2>
+            <ul id="post-feed" class="feed-list">
+                <li class="feed-placeholder">Waiting for simulator stream posts...</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
